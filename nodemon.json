@@ -1,0 +1,9 @@
+{
+    "ext": "js,json,html,css",
+    "ignore": ["node_modules", "dist"],
+    "restartable": "r",
+    "watch": ["*.*"],
+    "execMap": {
+        "js": "node"
+    }
+}
